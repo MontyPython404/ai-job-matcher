@@ -85,7 +85,7 @@ This is intentionally playful and makes the demo more memorable.
 
 - recruiter message output
 ### Analyzed Jobs
-![Analyzed Jobs](screenshots/analyzed_jobs_page.png)
+![Analyzed Jobs](screenshots/analyzed_job_page.png)
 
 - saved jobs table
 ### Saved Jobs
