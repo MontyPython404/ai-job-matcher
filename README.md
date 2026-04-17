@@ -78,10 +78,18 @@ This is intentionally playful and makes the demo more memorable.
 
 ## Screenshot ideas
 
-You can add screenshots here later:
+
 - main analysis screen
+### Job Analysis
+![Job Analysis](screenshots/main.png)
+
 - recruiter message output
+### Analyzed Jobs
+![Analyzed Jobs](screenshots/analyzed_jobs_page.png)
+
 - saved jobs table
+### Saved Jobs
+![Saved Jobs](screenshots/saved_jobs_view.png)
 
 ## Project structure
 
